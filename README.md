@@ -12,5 +12,6 @@ Plataforma web tipo **PWA** diseñada para alojar videojuegos, con control de ac
 - **Backend / Servicios:** Node.js, APIs, Mercado Pago
 - **Bases de datos:** SQL / Bases de datos relacionales
 
-## Autoría
-Colaboración en desarrollo web por **Daphne Vargas** — [GitHub](https://github.com/Daphne66)
+## Organización y autoría
+- **Organización:** Ludik-Studios
+- **Desarrollo Web Full Stack:** **Daphne Vargas y Jesús Rodríguez** — [GitHub](https://github.com/Daphne66)
